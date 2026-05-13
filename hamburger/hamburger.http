@@ -1,0 +1,6 @@
+@hamburger_HostAddress = http://localhost:5224
+
+GET {{hamburger_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
